@@ -1,5 +1,4 @@
 import { HeroBackground } from "@/components/sections/HeroBackground";
-import { heroImages } from "@/data/heroImages";
 
 interface PageHeroProps {
   title: string;
@@ -13,7 +12,7 @@ export function PageHero({ title, subtitle }: PageHeroProps) {
       aria-labelledby="page-hero-heading"
       className="relative isolate flex min-h-[320px] items-center justify-center py-16 text-center lg:min-h-[900px]"
     >
-      <HeroBackground images={heroImages} />
+      <HeroBackground image="/images/hero/freiburg1.jpeg" />
 
       <div className="mx-4 max-w-xl rounded-lg bg-white/60 p-8 backdrop-blur-sm sm:mx-8">
         <h1

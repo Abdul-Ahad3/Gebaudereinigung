@@ -1,7 +1,6 @@
 // src/components/sections/Hero.tsx
 import Link from "next/link";
 import { HeroBackground } from "./HeroBackground";
-import { heroImages } from "@/data/heroImages";
 import { content } from "@/data/content";
 
 export function Hero() {
@@ -14,7 +13,7 @@ export function Hero() {
           mobile image simply determines its own height; the desktop
           rotation fills this box once it becomes absolute at sm+. */}
       <div className="w-full sm:absolute sm:inset-0">
-        <HeroBackground images={heroImages} objectPosition="center 70%" />
+        <HeroBackground image="/images/hero/freiburg1.jpeg" objectPosition="center 70%" />
       </div>
 
       <div className="bg-white p-6 sm:absolute sm:bottom-8 sm:right-8 sm:max-w-md sm:rounded-lg sm:bg-white/60 sm:p-6 sm:backdrop-blur-sm lg:bottom-12 lg:right-16">
